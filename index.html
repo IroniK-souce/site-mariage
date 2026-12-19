@@ -3,122 +3,131 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Lisa &amp; Anthony · 21 août 2027</title>
-<meta name="description" content="Mariage de Lisa et Anthony, le 21 août 2027 au Château Laffitte-Teston. Programme, réponse à l'invitation et itinéraire.">
+<title>Lisa et Anthony</title>
+<meta name="claude:search" content="Site de mariage d'une page pour les invités : date, programme de la journée, bouton pour répondre à l'invitation via un formulaire, lieu avec itinéraire et infos pratiques. Ton vert olive et rose avec bords ondulés, comme un faire-part en ligne.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Pinyon+Script&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f4ef;--sage:#7a9466;--green:#2f6a1f;--ink:#2f3a2a;--line:#d9ddd0}
+:root{color-scheme:light;--olive:#2f6a1f;--oliveD:#7a9466;--rose:#f3f4ef;--roseL:#e4e9dc;--bg:#f3f4ef;--ink:#2f6a1f;--card:#fbfbf8}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--green);font:300 16px/1.7 Poppins,system-ui,sans-serif;text-align:center;overflow-x:clip}
-.sp{letter-spacing:.22em}
-.script{font-family:"Pinyon Script",cursive;letter-spacing:0;font-weight:400}
-section{padding:72px 22px;max-width:640px;margin:auto}
-h2{font:400 clamp(40px,10vw,56px)/1.1 "Pinyon Script",cursive;color:var(--sage);margin:0 0 26px}
-.rule{width:160px;height:1px;background:var(--green);margin:0 auto;opacity:.8}
-a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 30px;border:1px solid var(--green);color:var(--green);text-decoration:none;font-weight:400;letter-spacing:.2em;font-size:13px;text-transform:uppercase;transition:.25s}
-a.btn:hover,a.btn.fill{background:var(--green);color:var(--bg)}
-a.btn:focus-visible{outline:2px solid var(--sage);outline-offset:4px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+h2{font:400 clamp(38px,8vw,52px)/1.05 Parisienne,cursive;color:var(--olive);margin:0 0 18px;text-align:center}
+section{padding:56px 18px}.w{max-width:760px;margin:auto}
+.wave{display:block;width:100%;height:28px}
+a.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border-radius:999px;background:var(--olive);color:#fff;text-decoration:none;font-weight:600;letter-spacing:.02em}
+a.btn.alt{background:transparent;color:var(--olive);border:2px solid var(--olive)}
+a.btn:focus-visible{outline:3px solid var(--rose);outline-offset:3px}
+.todo{font-size:13px;opacity:.7;text-align:center}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:60px 22px 40px;max-width:none;color:var(--sage)}
-.hero .k{font-size:clamp(26px,6.5vw,40px);line-height:1.3;font-weight:400}
-.hero h1{font:400 clamp(58px,15vw,112px)/1.15 "Great Vibes",cursive;margin:22px 0 10px}
-.hero .d{font:400 clamp(40px,10vw,66px)/1.2 "Pinyon Script",cursive}
-.hero .l{margin-top:clamp(40px,12vh,110px);font-size:clamp(14px,3.6vw,19px);font-weight:400}
-.cd{display:flex;gap:28px;justify-content:center;margin:34px 0 0;color:var(--green)}
-.cd b{display:block;font:400 34px/1 "Pinyon Script",cursive}.cd span{font-size:11px;letter-spacing:.2em;text-transform:uppercase}
-.down{margin-top:34px;font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--sage);text-decoration:none}
+.hero{background:var(--oliveD);color:#fff;text-align:center;padding:64px 18px 40px;min-height:62vh;display:grid;place-items:center}
+.hero small{letter-spacing:.2em;font-size:13px;opacity:.85}
+.hero h1{font:400 clamp(56px,15vw,104px)/1 Parisienne,cursive;margin:14px 0;color:var(--rose)}
+.hero .d{font-size:20px;font-weight:500}
+.hero .p{opacity:.85;margin:4px 0 28px}
+.hero a.btn{background:var(--rose);color:#2f6a1f}
+.cd{display:flex;gap:18px;justify-content:center;margin:0 0 30px}
+.cd b{display:block;font-size:30px;font-weight:600}.cd span{font-size:13px;opacity:.8}
 </style>
 <header class="hero">
-  <div class="k sp">Nous nous<br>marions</div>
-  <h1>Lisa &amp; Anthony</h1>
-  <div class="d">le 21 août 2027</div>
-  <div class="cd" id="cd"></div>
-  <div class="l sp">Au château Laffitte-Teston</div>
-  <a class="down" href="#programme">Découvrir ↓</a>
+  <div>
+    <small>NOUS NOUS MARIONS</small>
+    <h1>Lisa &amp; Anthony</h1>
+    <div class="d">Samedi 21 août 2027</div>
+    <div class="p">Château Laffitte-Teston · Maumusson</div>
+    <div class="cd" id="cd"></div>
+    <a class="btn" href="#rsvp">Répondre à l'invitation</a>
+  </div>
 </header>
+<svg class="wave" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V10C1100 30 1000 30 900 10S700 -10 600 10 400 30 300 10 100 -10 0 10Z" fill="var(--oliveD)"/></svg>
 
 <style>
-.inv{font-size:clamp(15px,4vw,19px);font-weight:400}
-.date{font:400 clamp(34px,9vw,46px)/1.3 "Pinyon Script",cursive;color:var(--sage);margin:18px 0}
-.place{font-size:clamp(28px,7.5vw,38px);margin:6px 0 20px;color:var(--green)}
-.steps{margin-top:44px;display:grid;gap:34px}
-.steps .h{font-size:30px;line-height:1.2}
-.steps .t{font-size:clamp(15px,4vw,19px);font-weight:400}
-.steps .n{font-size:14px;color:var(--sage);margin-top:4px;letter-spacing:.05em}
+.prog{list-style:none;margin:0;padding:0;border-left:3px solid var(--oliveD);margin-left:8px}
+.prog li{position:relative;padding:0 0 26px 26px}
+.prog li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--olive);border:3px solid var(--bg)}
+.prog b{display:block;color:var(--olive);font-size:20px}
+.prog em{font-style:normal;font-size:14px;background:var(--roseL);padding:2px 10px;border-radius:999px}
 </style>
 <section id="programme">
-  <div class="inv sp">Nous avons la joie de vous<br>convier à notre mariage</div>
-  <div class="date">le 21 août 2027</div>
-  <div class="inv sp">Rendez-vous au</div>
-  <div class="place script">Château Laffitte-Teston</div>
-  <div class="inv sp">32400 Maumusson-Laguian</div>
-  <div class="steps">
-    <div class="rule"></div>
-    <div><div class="h script">15h</div><div class="t sp">Cérémonie laïque</div></div>
-    <div><div class="t sp">Suivi d'un vin d'honneur</div><div class="h script">jusqu'à 21h</div></div>
-    <div><div class="h script">À partir de 21h</div><div class="t sp">Repas &amp; soirée dansante</div><div class="n">Pour les invités conviés au repas, précisé sur votre faire-part</div></div>
+  <div class="w">
+    <h2>Le programme</h2>
+    <ul class="prog">
+      <li><b>15h00 · Cérémonie laïque</b>Au Château Laffitte-Teston.</li>
+      <li><b>Vin d'honneur</b>Jusqu'à 21h, pour tous nos invités.</li>
+      <li><b>21h00 · Repas &amp; soirée dansante</b><em>Sur invitation précisée sur votre faire-part</em></li>
+    </ul>
   </div>
 </section>
 
 <style>
-.rs{background:var(--green);color:var(--bg);max-width:none}
-.rs h2{color:var(--bg)}
-.rs p{max-width:460px;margin:0 auto 30px}
-.rs a.btn{border-color:var(--bg);color:var(--bg)}
-.rs a.btn:hover{background:var(--bg);color:var(--green)}
+.rs{background:var(--roseL);color:#2f6a1f;text-align:center}
+.rs h2{color:#2f6a1f}
+.rs p{max-width:520px;margin:0 auto 24px}
+.rs a.btn{background:#2f6a1f}
 </style>
+<svg class="wave" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 28V18C100 -2 200 -2 300 18S500 38 600 18 800 -2 900 18 1100 38 1200 18V28Z" fill="var(--roseL)"/></svg>
 <section class="rs" id="rsvp">
-  <h2>Votre réponse</h2>
-  <p>Merci de nous confirmer votre présence avant le <strong style="font-weight:500">1er juin 2027</strong>.</p>
-  <a class="btn" href="https://forms.google.com/" target="_blank" rel="noopener">Répondre à l'invitation</a>
+  <div class="w">
+    <h2>Votre réponse</h2>
+    <p>Merci de nous confirmer votre présence avant le <strong id="dl">1er juin 2027</strong>. Ça prend une minute&nbsp;!</p>
+    <a class="btn" id="form" href="https://forms.google.com/" target="_blank" rel="noopener">Répondre au formulaire</a>
+  </div>
 </section>
+<svg class="wave" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1200V10C1100 30 1000 30 900 10S700 -10 600 10 400 30 300 10 100 -10 0 10Z" fill="var(--roseL)"/></svg>
 
 <style>
-.go{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:26px}
-.addr{font-weight:400}
+.lieu{display:grid;gap:22px;text-align:center}
+.lieu svg.m{width:100%;max-width:440px;margin:auto;height:auto}
+.bt{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 </style>
 <section id="lieu">
-  <h2>Le lieu</h2>
-  <div class="addr sp">Château Laffitte-Teston</div>
-  <div>32400 Maumusson-Laguian</div>
-  <div class="go">
-    <a class="btn fill" href="https://www.google.com/maps/search/?api=1&amp;query=Ch%C3%A2teau%20Laffitte-Teston%2032400%20Maumusson-Laguian" target="_blank" rel="noopener">Google Maps</a>
-    <a class="btn" href="https://waze.com/ul?q=Chateau%20Laffitte-Teston%20Maumusson-Laguian&amp;navigate=yes" target="_blank" rel="noopener">Waze</a>
+  <div class="w lieu">
+    <h2>Le lieu</h2>
+    <svg class="m" viewBox="0 0 440 200" aria-label="Illustration du château">
+      <path d="M0 170C80 150 140 160 220 168S360 150 440 165V200H0Z" fill="var(--olive)" opacity=".35"/>
+      <g fill="var(--card)" stroke="var(--olive)" stroke-width="3">
+        <rect x="140" y="70" width="160" height="100"/>
+        <rect x="100" y="50" width="48" height="120"/><rect x="292" y="50" width="48" height="120"/>
+      </g>
+      <g fill="var(--oliveD)"><path d="M96 52L124 18 152 52Z"/><path d="M288 52L316 18 344 52Z"/><path d="M136 72L220 34 304 72Z"/></g>
+      <g fill="var(--olive)"><rect x="205" y="120" width="30" height="50" rx="15"/><rect x="160" y="95" width="20" height="26"/><rect x="260" y="95" width="20" height="26"/><rect x="114" y="80" width="20" height="26"/><rect x="306" y="80" width="20" height="26"/></g>
+      <g fill="var(--olive)"><circle cx="40" cy="140" r="26"/><circle cx="400" cy="138" r="28"/><circle cx="70" cy="150" r="18"/></g>
+    </svg>
+    <div><strong>Château Laffitte-Teston</strong><br>32400 Maumusson-Laguian</div>
+    <div class="bt">
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Ch%C3%A2teau%20Laffitte-Teston%2032400%20Maumusson-Laguian" target="_blank" rel="noopener">Itinéraire Google Maps</a>
+      <a class="btn alt" href="https://waze.com/ul?q=Chateau%20Laffitte-Teston%20Maumusson-Laguian&amp;navigate=yes" target="_blank" rel="noopener">Ouvrir dans Waze</a>
+    </div>
   </div>
 </section>
-
-<div class="rule"></div>
 
 <style>
-.inf{display:grid;gap:30px;text-align:center}
-.inf b{display:block;font:400 30px/1.2 "Pinyon Script",cursive;color:var(--sage);margin-bottom:4px}
-.todo{font-size:12px;color:var(--sage);margin-top:30px}
-footer{padding:60px 22px 70px;color:var(--sage)}
-footer .n{font:400 44px/1.1 "Great Vibes",cursive}
-footer .s{font-size:12px;letter-spacing:.25em;margin-top:8px}
+.inf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:16px}
+.inf div{background:var(--card);border:2px solid var(--roseL);border-radius:20px;padding:20px}
+.inf b{display:block;color:var(--olive);font-size:18px;margin-bottom:4px}
+footer{background:var(--oliveD);color:#fff;text-align:center;padding:36px 18px;font:400 34px Parisienne,cursive}
 </style>
-<section id="infos">
-  <h2>Infos pratiques</h2>
-  <div class="inf">
-    <div><b>Parking</b>Sur place, au château.</div>
-    <div><b>Hébergement</b>Liste des hôtels et gîtes proches à venir.</div>
-    <div><b>Contact</b>Une question ? Écrivez-nous.</div>
+<section id="infos" style="background:var(--roseL)">
+  <div class="w">
+    <h2>Infos pratiques</h2>
+    <div class="inf">
+      <div><b>Parking</b>Sur place, au château.</div>
+      <div><b>Hébergement</b>Liste des hôtels et gîtes proches à venir.</div>
+            <div><b>Contact</b>Une question ? Écrivez-nous.</div>
+    </div>
+    <p class="todo">Textes provisoires, à compléter par les mariés.</p>
   </div>
-  <p class="todo">Informations provisoires, bientôt complétées.</p>
 </section>
-<footer><div class="n">Lisa &amp; Anthony</div><div class="s">21 · 08 · 2027</div></footer>
+<footer>Lisa &amp; Anthony · 21.08.2027</footer>
 
 <script>
 {
 const t=new Date(2027,7,21,15,0),el=document.getElementById('cd');
-const draw=()=>{const s=Math.max(0,(t-new Date())/1e3);el.innerHTML=[[Math.floor(s/86400),'jours'],[Math.floor(s%86400/3600),'heures'],[Math.floor(s%3600/60),'min']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')};
+const draw=()=>{let s=Math.max(0,(t-new Date())/1e3);const d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);el.innerHTML=[[d,'jours'],[h,'heures'],[m,'min']].map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('')};
 draw();setInterval(draw,30000);
 }
 </script>
