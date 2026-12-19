@@ -162,13 +162,20 @@ const H=[
  ["Le Monastère de Saint-Mont","Hôtel & spa · Saint-Mont",43.6436,-0.1531],
  ["La Cour des Saligues","Chambres d'hôtes · Riscle",43.6578,-0.0832],
  ["Gîte, spa & vin au grenier de Madiran","Gîte · Madiran",43.5505,-0.0590],
- ["Chambre d'hôtes Oeuil de Bouc","Chambre d'hôtes · Madiran",43.5480,-0.0560]
+ ["Chambre d'hôtes Oeuil de Bouc","Chambre d'hôtes · Madiran",43.5480,-0.0560],
+ ["Logis Hôtel le Pont d'Arcole","Hôtel · Riscle",43.6560,-0.0870],
+ ["N'Atura Hôtel","Hôtel · Aire-sur-l'Adour",43.7015,-0.2630],
+ ["Chambres d'hôtes Le Mas","Chambres d'hôtes · Aire-sur-l'Adour",43.6990,-0.2580],
+ ["Bastide du Cosset","Chambres d'hôtes · Barcelonne-du-Gers",43.7040,-0.2380],
+ ["Logis Hôtel Solenca","Hôtel · Nogaro",43.7600,-0.0370],
+ ["Hôtel-Restaurant le Commerce","Hôtel · Nogaro",43.7585,-0.0325],
+ ["Hostellerie Les Magnolias","Hôtel · Plaisance",43.6060,0.0460]
 ];
 const g=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q);
 const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 document.getElementById('heb').innerHTML=H.map(h=>`<a href="${g(h[0]+' '+h[1].split('· ')[1])}" target="_blank" rel="noopener"><b>${esc(h[0])}</b><span>${esc(h[1])}</span></a>`).join('');
 if(window.L){
- const m=L.map('map',{scrollWheelZoom:false}).setView(V,11);
+ const m=L.map('map',{scrollWheelZoom:false}).setView(V,10);
  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap',maxZoom:18}).addTo(m);
  const ic=c=>L.divIcon({className:'',html:`<div class="pin ${c}"></div>`,iconSize:[22,22],iconAnchor:[11,11]});
  L.marker(V,{icon:ic('v')}).addTo(m).bindPopup('<b>Château Laffitte-Teston</b><br>Lieu du mariage');
